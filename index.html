@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nikul Boharwal, Android developer working in Kotlin, Jetpack Compose and Flutter. Portfolio with MyPlanner and Mavries.">
+<title>Nikul Boharwal · Android developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fb;--ink:#0f1b2d;--mute:#667085;--sv:#eef2f8;--line:#e3e8f0;--pri:#1e3a5f;--navy2:#2a4b85;--grn:#0e8772;--grn2:#10ad7e;--gt:#e3f5ee;--red:#e5484d;--amb:#f5eee3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,.figs strong,nav b{font-family:"Space Grotesk",Inter,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:600;letter-spacing:-.01em}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(245,247,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav b{font-weight:600;font-size:18px}
+nav .links{display:flex;gap:4px}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:500;padding:10px 14px;border-radius:999px}
+nav .links a:hover{background:#fff;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:14px;background:var(--pri);color:#fff;font-weight:500;text-decoration:none;border:0;font:inherit;font-weight:500;cursor:pointer}
+.btn.tonal{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,.strip:focus-visible{outline:3px solid var(--grn2);outline-offset:3px}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--sv);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:500;color:var(--mute)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#2fb36b}
+.hero h1{font-size:clamp(40px,6vw,64px);margin:0 0 12px}
+.hero .role{font-size:clamp(19px,2.2vw,23px);color:var(--grn);font-weight:600;font-family:"Space Grotesk",Inter,sans-serif}
+.hero p{color:var(--mute);max-width:32em;font-size:17px;margin:16px 0 0}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.stack li{border:1px solid var(--line);border-radius:10px;padding:5px 12px;font-size:14px;font-weight:500;background:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stage{position:relative;display:flex;justify-content:center;padding:10px 0 40px}
+.phone{width:min(58%,250px);aspect-ratio:540/1173;border-radius:38px;padding:8px;background:#0f1b2d;box-shadow:0 30px 60px -20px rgba(15,27,45,.4);position:relative;z-index:2}
+.phone.back{position:absolute;right:2%;top:14%;width:min(46%,200px);z-index:1;opacity:.96;transform:rotate(4deg)}
+.stage{justify-content:flex-start;padding-left:4%}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:29px;display:block;background:#fff}
+.code{position:absolute;left:0;bottom:0;width:min(64%,290px);background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font:12.5px/1.6 "Roboto Mono",ui-monospace,monospace;box-shadow:0 12px 30px -12px rgba(20,40,30,.25);white-space:pre;overflow:hidden}
+.cap{font-size:13px;color:var(--mute);text-align:center;margin-top:4px}
+
+/* sections */
+.label{color:var(--mute);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,3.6vw,40px);max-width:22em}
+.lead{color:var(--mute);max-width:40em;margin:12px 0 0;font-size:17px}
+.surf{background:var(--sv)}
+.proj{margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3.5vw,40px)}
+.proj+.proj{margin-top:24px}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 20px}
+.proj h3{font-size:clamp(26px,3vw,32px)}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600;background:var(--gt);color:var(--grn)}
+.badge.wip{background:var(--amb);color:#7a4e12}
+.proj .tag{color:var(--mute);font-weight:500;margin:6px 0 0}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:22px}
+.proj p{color:var(--mute);margin:0 0 16px}
+.figs{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,40px);margin:4px 0 18px}
+.figs strong{display:block;font-size:clamp(28px,3vw,34px);font-weight:700;color:var(--ink);line-height:1;margin-bottom:4px}
+.figs span{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.chips li{background:var(--sv);border-radius:10px;padding:5px 12px;font-size:14px;font-weight:500}
+.feats{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.feats li{padding-left:28px;position:relative}
+.feats li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:6px;background:var(--gt);box-shadow:inset 0 0 0 5px var(--gt),inset 0 0 0 8px var(--grn)}
+.feats b{display:block;font-weight:500}
+.feats span{color:var(--mute);font-size:15px}
+.lnk{color:var(--grn);font-weight:500;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.lnk:hover{text-decoration:underline}
+.strip-wrap{margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.strip figure{flex:none;width:min(56vw,190px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid var(--line);background:#fff;box-shadow:0 10px 24px -14px rgba(15,27,45,.3)}
+.strip figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
+.strip-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.strip-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:18px;cursor:pointer}
+.strip-nav button:hover{background:var(--sv)}
+
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.sk{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.sk:first-child{background:linear-gradient(150deg,var(--pri),var(--navy2));border:0;color:#fff}.sk:first-child ul{color:#c9d6ea}
+.sk:nth-child(2){background:linear-gradient(150deg,var(--grn),var(--grn2));border:0;color:#fff}.sk:nth-child(2) ul{color:#d4f3e7}
+.sk h3{font-size:19px;margin-bottom:12px}
+.sk ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:6px}
+
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.svc b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
+.svc span{color:var(--mute);font-size:15px}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;padding:0;list-style:none;counter-reset:s}
+.steps li{display:flex;align-items:center;gap:10px;background:var(--sv);border-radius:999px;padding:8px 18px 8px 8px;font-weight:500}
+.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-size:14px}
+
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,64px);align-items:start}
+.about p{color:var(--mute);font-size:17px;margin:0 0 16px}
+.about .figs{margin-top:24px}
+.contact .box{background:linear-gradient(150deg,var(--pri),var(--navy2));color:#fff;border-radius:24px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.contact p{margin:10px 0 0;font-size:17px;max-width:30em;color:#c9d6ea}
+.mail small{opacity:.75}
+.mail strong{display:block;font-size:clamp(17px,2.2vw,21px);font-weight:500;overflow-wrap:anywhere;margin:4px 0 16px}
+.mail .row{display:flex;flex-wrap:wrap;gap:10px}
+.mail .btn:not(.out){background:var(--grn2);color:#fff}.mail .out{background:transparent;color:#fff;border:1px solid #5d7aa8}
+footer{padding-block:24px;color:var(--mute);font-size:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+
+@media(max-width:860px){
+ .hero .wrap,.cols,.contact .box,.about{grid-template-columns:minmax(0,1fr)}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .skills{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+ nav .links{display:none}
+ .svc{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.strip{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Nikul Boharwal</b><div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band hero"><div class="wrap">
+ <div>
+  <h1>Nikul Boharwal</h1>
+  <div class="role">Android developer · Kotlin, Jetpack Compose &amp; Flutter</div>
+  <p>I build clean, offline-first Android apps with modern architecture, from the first screen to a Play Store release.</p>
+  <ul class="stack"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>Room</li><li>Flutter</li><li>Firebase</li></ul>
+  <div class="cta"><a class="btn" href="#work">View my work</a><a class="btn tonal" href="#contact">Contact me</a></div>
+ </div>
+ <div>
+  <div class="stage">
+   <div class="phone"><img src="img/mv-01.webp" alt="Mavries home dashboard with total balance, income and expenses, due bills and accounts" width="540" height="1173"></div>
+   <div class="phone back"><img src="img/mp-today.webp" alt="MyPlanner Today screen with progress and today's schedule" width="540" height="1170"></div>
+  </div>
+  <div class="cap">Mavries (Flutter) and MyPlanner (Kotlin, Jetpack Compose)</div>
+ </div>
+</div></header>
+
+<section class="band" id="about"><div class="wrap about">
+ <div>
+  <div class="label">About me</div>
+  <h2>An Android developer who likes apps that just work</h2>
+ </div>
+ <div>
+  <p>I'm an Android developer with three years of experience building mobile apps in Kotlin and Jetpack Compose, and cross-platform apps in Flutter. I care about clean architecture, data that stays safe on the device, and interfaces that feel native and simple.</p>
+  <p>Outside work I build my own apps end to end, from data models and business logic to UI, testing and release. Two of them are below.</p>
+  <div class="figs"><div><strong>3 yrs</strong><span>Android development</span></div><div><strong>2</strong><span>apps built end to end</span></div><div><strong>~320</strong><span>tests in one codebase</span></div></div>
+ </div>
+</div></section>
+
+<section class="band surf" id="work"><div class="wrap">
+ <div class="label">Selected work</div>
+ <h2>Apps I've built end to end</h2>
+ <p class="lead">One native Android app and one Flutter app. Both keep data on the device and work without a connection.</p>
+
+ <article class="proj">
+  <div class="ph"><h3>MyPlanner</h3><span class="badge">Native Android · Open source</span></div>
+  <div class="tag">Offline-first daily planner</div>
+  <div class="cols">
+   <div>
+    <p>A simple planner that keeps a recurring daily schedule, one-off reminders and notes in one place, and tracks your streak. No account and no network access: everything stays on the device.</p>
+    <div class="figs"><div><strong>3</strong><span>tabs: Today, Calendar, Notebook</span></div><div><strong>4</strong><span>colour themes</span></div><div><strong>0</strong><span>network calls</span></div></div>
+    <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Room</li></ul>
+    <a class="lnk" href="https://github.com/nikul1711/MyPlanner">github.com/nikul1711/MyPlanner →</a>
+   </div>
+   <ul class="feats">
+    <li><b>Today dashboard</b><span>Progress, reminders, notes and streak at a glance.</span></li>
+    <li><b>Repeating schedule</b><span>Set the time and weekdays once; it appears every day it should.</span></li>
+    <li><b>Calendar</b><span>Month view marking schedule, reminders and notes, with quick add.</span></li>
+    <li><b>Notebook</b><span>Searchable notes grouped into notebooks like Work and Fitness.</span></li>
+    <li><b>Themes</b><span>Baseline, Fresh, Indigo and Dynamic colour, light and dark.</span></li>
+   </ul>
+  </div>
+  <div class="strip-wrap">
+   <div class="strip" tabindex="0" aria-label="MyPlanner screenshots">
+    <figure><img src="img/mp-today.webp" alt="Today screen" width="540" height="1170" loading="lazy"><figcaption>Today</figcaption></figure>
+    <figure><img src="img/mp-today-reminders.webp" alt="Schedule and reminders" width="540" height="1170" loading="lazy"><figcaption>Reminders</figcaption></figure>
+    <figure><img src="img/mp-schedule-dialog.webp" alt="Add to schedule dialog with weekday picker" width="540" height="1170" loading="lazy"><figcaption>Add to schedule</figcaption></figure>
+    <figure><img src="img/mp-calendar.webp" alt="Calendar month view" width="540" height="1170" loading="lazy"><figcaption>Calendar</figcaption></figure>
+    <figure><img src="img/mp-notebook.webp" alt="Notebook with search and filters" width="540" height="1170" loading="lazy"><figcaption>Notebook</figcaption></figure>
+    <figure><img src="img/mp-editor.webp" alt="Note editor" width="540" height="1170" loading="lazy"><figcaption>Note editor</figcaption></figure>
+    <figure><img src="img/mp-settings.webp" alt="Settings with colour themes" width="540" height="1170" loading="lazy"><figcaption>Settings</figcaption></figure>
+   </div>
+   <div class="strip-nav"><button type="button" class="prev" aria-label="Previous screenshot">←</button><button type="button" class="next" aria-label="Next screenshot">→</button></div>
+  </div>
+ </article>
+
+ <article class="proj">
+  <div class="ph"><h3>Mavries</h3><span class="badge wip">Flutter · In development</span></div>
+  <div class="tag">Personal finance for people on a tight salary, built for India</div>
+  <div class="cols">
+   <div>
+    <p>Started as a bank-transaction tracker and grew into a money-planning tool: ₹ with lakh and crore grouping, EMIs, credit-card billing cycles and income-tax sections. Data lives on the phone, with an encrypted backup synced to the user's account so a new phone restores everything after sign-in.</p>
+    <div class="figs"><div><strong>~320</strong><span>automated tests</span></div><div><strong>AES-256</strong><span>encrypted backups</span></div></div>
+    <ul class="chips"><li>Flutter · Dart</li><li>Material 3</li><li>Isar</li><li>Provider</li><li>Firebase Auth</li><li>fl_chart</li></ul>
+    <p style="font-size:15px;margin:0">Personal project, not yet released.</p>
+   </div>
+   <ul class="feats">
+    <li><b>Loans and EMIs</b><span>Reducing, flat and interest-free schedules with due-date reminders.</span></li>
+    <li><b>Money planning</b><span>Net worth forecast, money runway, monthly plan and avalanche vs snowball payoff.</span></li>
+    <li><b>Budgets and reports</b><span>Category budgets with 80% and 100% warnings, plus daily to monthly bank-wise reports.</span></li>
+    <li><b>Credit cards</b><span>Statement and due dates, minimum due, part payments.</span></li>
+    <li><b>Security</b><span>PIN with biometrics, screenshot blocking, encrypted PDF and CSV export.</span></li>
+    <li><b>Sync and tax</b><span>Email and Google sign-in, cloud backup, 80C, 80E and 24(b) report.</span></li>
+   </ul>
+  </div>
+  <div class="strip-wrap">
+   <div class="strip" tabindex="0" aria-label="Mavries screenshots">
+    <figure><img src="img/mv-01.webp" alt="Home dashboard with total balance, due items and accounts" width="540" height="1173" loading="lazy"><figcaption>Home</figcaption></figure>
+    <figure><img src="img/mv-02.webp" alt="Upcoming EMIs and credit cards" width="540" height="1173" loading="lazy"><figcaption>Upcoming EMIs</figcaption></figure>
+    <figure><img src="img/mv-03.webp" alt="Net worth forecast chart" width="540" height="1173" loading="lazy"><figcaption>Net worth forecast</figcaption></figure>
+    <figure><img src="img/mv-04.webp" alt="Monthly bank-wise report" width="540" height="1173" loading="lazy"><figcaption>Reports</figcaption></figure>
+    <figure><img src="img/mv-05.webp" alt="Loans and EMI tracking" width="540" height="1173" loading="lazy"><figcaption>Loans and EMIs</figcaption></figure>
+    <figure><img src="img/mv-06.webp" alt="Money runway over the next 90 days" width="540" height="1173" loading="lazy"><figcaption>Money runway</figcaption></figure>
+    <figure><img src="img/mv-07.webp" alt="Monthly plan showing where the salary goes" width="540" height="1173" loading="lazy"><figcaption>Monthly plan</figcaption></figure>
+    <figure><img src="img/mv-09.webp" alt="Category budgets with progress bars" width="540" height="1173" loading="lazy"><figcaption>Budgets</figcaption></figure>
+    <figure><img src="img/mv-10.webp" alt="Bank accounts list" width="540" height="1173" loading="lazy"><figcaption>Bank accounts</figcaption></figure>
+    <figure><img src="img/mv-08.webp" alt="Home dashboard in dark theme" width="540" height="1173" loading="lazy"><figcaption>Dark theme</figcaption></figure>
+   </div>
+   <div class="strip-nav"><button type="button" class="prev" aria-label="Previous screenshot">←</button><button type="button" class="next" aria-label="Next screenshot">→</button></div>
+  </div>
+ </article>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+ <div class="label">Skills</div>
+ <h2>Native Android first, Flutter when it fits</h2>
+ <div class="skills">
+  <div class="sk"><h3>Android</h3><ul><li>Kotlin, Coroutines</li><li>Jetpack Compose, Material 3</li><li>MVVM architecture</li><li>Room database</li></ul></div>
+  <div class="sk"><h3>Flutter</h3><ul><li>Dart, Flutter</li><li>Provider state</li><li>Isar database</li><li>Charts, PDF, notifications</li></ul></div>
+  <div class="sk"><h3>Backend &amp; release</h3><ul><li>Firebase Auth and sync</li><li>REST API integration</li><li>Encryption and app lock</li><li>Play Store publishing</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band surf" id="expertise"><div class="wrap">
+ <div class="label">Expertise</div>
+ <h2>What I do well</h2>
+ <div class="svc">
+  <div><b>Modern Android UI</b><span>Jetpack Compose and Material 3 screens with dynamic colour, light and dark themes.</span></div>
+  <div><b>Clean architecture</b><span>MVVM with clear layers, and business logic kept testable apart from the UI.</span></div>
+  <div><b>Offline-first data</b><span>Room and Isar databases that keep balances and records consistent on the device.</span></div>
+  <div><b>Security and sync</b><span>App lock with biometrics, AES-256 encrypted backups and Firebase sign-in.</span></div>
+  <div><b>Notifications</b><span>Scheduled reminders with actions you can answer from the notification.</span></div>
+  <div><b>Reports and export</b><span>Charts, plus PDF and CSV statements with password protection.</span></div>
+  <div><b>Testing</b><span>Unit tests for engines and logic, run without a device or database.</span></div>
+  <div><b>Release</b><span>SDK upgrades, signing and Play Store publishing.</span></div>
+ </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap"><div class="box">
+ <div>
+  <h2>Get in touch</h2>
+  <p>Happy to talk about Android, Flutter or anything on this page.</p>
+ </div>
+ <div class="mail">
+  <small>Email</small>
+  <strong id="em">boharwalnikul1711@gmail.com</strong>
+  <div class="row"><a class="btn" href="mailto:boharwalnikul1711@gmail.com">Write an email</a><button class="btn out" id="cp" type="button">Copy address</button></div>
+ </div>
+</div></div></section>
+
+<footer><div class="wrap">© 2026 Nikul Boharwal · Android developer</div></footer>
+
+<script>{
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('em').textContent);b.textContent='Copied'}catch(e){b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy address',2200)});
+for(const wrap of document.querySelectorAll('.strip-wrap')){
+ const s=wrap.querySelector('.strip');
+ const go=d=>{const f=s.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:200;s.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+ wrap.querySelector('.prev').addEventListener('click',()=>go(-1));
+ wrap.querySelector('.next').addEventListener('click',()=>go(1));
+ s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+}
+}</script>
+
+</body>
+</html>
